@@ -1,0 +1,425 @@
+html {
+    scroll-padding-top: 100px; /* Memberi jarak agar tidak tertutup navbar */
+    scroll-behavior: smooth; /* Membuat efek gulir/scroll jadi mulus dan elegan */
+}
+/* --- PENGATURAN WARNA & FONT --- */
+:root {
+    --primary-color: #1a1a1a;
+    --accent-color: #d32f2f; /* Warna merah aksen mirip website kementerian */
+    --bg-color: #ffffff;
+    --text-color: #4a4a4a;
+    --light-bg: #f9f9f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* --- NAVIGASI CLEAN --- */
+nav {
+    background-color: rgba(255, 255, 255, 0.95);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* --- HERO BANNER --- */
+.hero {
+    /* Ganti URL di bawah ini jika ingin mengganti gambar background utama */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(https://i.pinimg.com/1200x/13/03/87/130387a2ac44381f13a443acc45055f7.jpg) center/cover no-repeat;
+    
+    height: 100vh; /* <-- Ubah bagian ini dari 80vh menjadi 100vh */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.hero-content .author {
+    font-size: 0.9rem;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* --- KONTEN UTAMA --- */
+.container {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.content-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+
+/* Membalik posisi gambar dan teks untuk selang-seling */
+.content-section.reverse {
+    flex-direction: row-reverse;
+}
+
+.section-image {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.section-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.section-image:hover img {
+    transform: scale(1.05); /* Efek zoom tipis saat di-hover */
+}
+
+.section-text {
+    flex: 1;
+}
+
+.section-text h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.divider {
+    height: 4px;
+    width: 60px;
+    background-color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.section-text p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* --- KOTAK WAWANCARA ELEGAN --- */
+.interview-box {
+    background-color: var(--light-bg);
+    padding: 30px;
+    border-radius: 8px;
+    position: relative;
+    border-left: 4px solid var(--accent-color);
+}
+
+.quote-icon {
+    font-size: 3rem;
+    color: var(--accent-color);
+    opacity: 0.3;
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    font-family: Georgia, serif;
+}
+
+.quote-text {
+    font-style: italic;
+    font-size: 1.1rem !important;
+    color: var(--primary-color);
+    margin-bottom: 10px !important;
+}
+
+.quote-author {
+    font-weight: 600;
+    font-size: 0.9rem !important;
+    text-align: right;
+    color: var(--text-color);
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+footer p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+/* --- BAGIAN TIM / ANGGOTA --- */
+.team-section {
+    margin: 100px auto;
+    padding: 0 20px;
+}
+
+.team-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.team-header h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.center-divider {
+    margin: 0 auto 20px auto;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Biar kalau di HP otomatis turun ke bawah */
+}
+
+.team-card {
+    background: var(--light-bg);
+    border-top: 4px solid var(--accent-color);
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px); /* Efek kartu terangkat saat disentuh mouse */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.team-card .avatar {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.team-card h3 {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.team-card p {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    margin-bottom: 5px;
+    text-align: center; /* Menimpa settingan justify di teks utama */
+}
+
+.team-card .role {
+    font-weight: 600;
+    color: var(--accent-color);
+    margin-top: 15px;
+    font-size: 0.85rem;
+}
+.team-photo {
+    width: 80px; /* <-- Ubah angka ini jadi lebih kecil (misal 80px atau 70px) */
+    height: 80px; /* <-- Samakan angkanya dengan width biar tetap bulat sempurna */
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white; /* Ketebalan garis putihnya aku kurangin sedikit biar pas */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+/* --- BAGIAN LATAR BELAKANG --- */
+.about-section {
+    margin-bottom: 100px;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-header h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.center-divider {
+    margin: 0 auto 20px auto;
+}
+
+.about-content > p {
+    font-size: 1.1rem;
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 40px auto;
+    color: var(--text-color);
+}
+
+.about-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.about-box {
+    flex: 1;
+    background-color: var(--light-bg);
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.about-box h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.about-box ul {
+    padding-left: 20px;
+}
+
+.about-box ul li {
+    margin-bottom: 10px;
+}
+/* --- BAGIAN GALERI DOKUMENTASI --- */
+.gallery-section {
+    margin-bottom: 100px;
+}
+
+.gallery-grid {
+    display: grid;
+    /* Ini otomatis menyesuaikan kolom di HP maupun Laptop, jadi ga perlu kode tambahan untuk versi HP! */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    aspect-ratio: 4/3; /* Membuat ukuran semua foto seragam */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1); /* Efek zoom tipis */
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: white;
+    padding: 30px 15px 15px;
+    font-size: 0.95rem;
+    text-align: center;
+    font-weight: 600;
+    transform: translateY(100%); /* Menyembunyikan teks di bawah */
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover .gallery-caption {
+    transform: translateY(0); /* Memunculkan teks saat disentuh */
+}
+/* --- RESPONSIVE MOBILE --- */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .content-section, .content-section.reverse {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 60px;
+    }
+
+    .section-text h2 {
+        font-size: 2rem;
+    }
+}
